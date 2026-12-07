@@ -1,0 +1,190 @@
+.search-section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: radial-gradient(circle at top, #1d2230 0%, #111318 65%);
+  color: #f3f4f6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.search-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.search-heading {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #f9fafb;
+}
+
+/* Форма пошуку */
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 520px;
+  margin: 0 auto 28px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: 1px solid #2e3446;
+  background-color: #191d28;
+  color: #f9fafb;
+  font-size: 0.98rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: #7c859e;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22);
+}
+
+.search-button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 10px;
+  background-color: #6366f1;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.12s ease;
+}
+
+.search-button:hover {
+  background-color: #4f46e5;
+}
+
+.search-button:active {
+  transform: scale(0.98);
+}
+
+/* Статуси та помилки */
+.status-badge,
+.status-message,
+.error-message {
+  max-width: 520px;
+  margin: 12px auto;
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.status-badge,
+.status-message {
+  background-color: rgba(99, 102, 241, 0.14);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  color: #c7d2fe;
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.38);
+  color: #fca5a5;
+}
+
+/* Сітка карток */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 14px;
+  background-color: #181c27;
+  border: 1px solid #262c3d;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  border-color: #434c69;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.42);
+}
+
+.movie-poster-wrap {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  overflow: hidden;
+  background-color: #11141c;
+}
+
+.movie-poster {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px;
+  flex: 1;
+}
+
+.movie-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.movie-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #f9fafb;
+}
+
+.movie-year {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: #252b3b;
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.movie-type {
+  align-self: flex-start;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background-color: rgba(99, 102, 241, 0.16);
+  color: #a5b4fc;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+@media (max-width: 540px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+}
